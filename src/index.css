@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Smooth dark mode transitions */
+  html {
+    transition: background-color 0.3s ease;
+  }
+
+  /* Dark mode scrollbar styling */
+  .dark ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .dark ::-webkit-scrollbar-track {
+    background: #16181C;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: #2F3336;
+    border-radius: 4px;
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: #3E4144;
+  }
+}
+
+@layer components {
+  /* Dark mode card glow effect on hover */
+  .dark .hover\:shadow-lg:hover {
+    box-shadow: 0 0 20px rgba(232, 65, 66, 0.1);
+  }
+
+  /* Dark mode button glow */
+  .dark button.bg-avax-red:hover {
+    box-shadow: 0 0 20px rgba(232, 65, 66, 0.3);
+  }
+
+  /* Dark mode input focus glow */
+  .dark input:focus,
+  .dark select:focus {
+    box-shadow: 0 0 0 2px rgba(232, 65, 66, 0.2);
+  }
+}

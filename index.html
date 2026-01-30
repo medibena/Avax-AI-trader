@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <script>
+      // Check for saved theme preference or default to dark
+      if (localStorage.getItem('avax-theme') === 'light') {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+    <style>
+      /* Prevent white flash while loading */
+      html.dark { background-color: #000000; }
+    </style>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avalanche On-Chain AI Trading</title>
+ </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
